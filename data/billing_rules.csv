@@ -1,0 +1,7 @@
+rule_id,rule_name,rule_type,threshold,severity,active
+R001,Duplicate line check,duplicate,,High,Yes
+R002,Rate exceeds approved rate,rate,,High,Yes
+R003,Vague description,text,"review,work,call,email",Medium,Yes
+R004,Excessive daily hours,hours,8,Medium,Yes
+R005,Missing matter code,required,Matter Code,High,Yes
+R006,Non-approved expense,expense,"meals,travel,printing",Medium,Yes

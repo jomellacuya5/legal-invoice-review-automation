@@ -1,0 +1,13 @@
+Invoice ID,Law Firm,Matter Code,Matter Type,Invoice Date,Timekeeper Name,Role,Work Date,Description,Hours,Rate,Amount,Expense Type
+INV-001,Smith & Gray LLP,MAT-1001,Contract Review,2026-08-01,Ana Cruz,Partner,2026-08-01,Review vendor contract,2,450,900,
+INV-001,Smith & Gray LLP,MAT-1001,Contract Review,2026-08-01,Ana Cruz,Partner,2026-08-01,Review vendor contract,2,450,900,
+INV-002,Smith & Gray LLP,MAT-1002,Employment Matter,2026-08-02,Mark Lee,Associate,2026-08-02,Legal research,3,350,1050,
+INV-003,Bright Legal Group,,Compliance Review,2026-08-03,James Park,Partner,2026-08-03,Call,1,500,500,
+INV-004,Bright Legal Group,MAT-1004,Litigation Support,2026-08-04,Nina Santos,Paralegal,2026-08-04,Document organization,9,125,1125,
+INV-005,Bright Legal Group,MAT-1005,Regulatory Filing,2026-08-05,James Park,Partner,2026-08-05,Filing preparation,2,500,1000,meals
+INV-006,Smith & Gray LLP,MAT-1006,Vendor Dispute,2026-08-06,Mark Lee,Associate,2026-08-06,Email,0.5,275,137.5,
+INV-007,Bright Legal Group,MAT-1007,Policy Review,2026-08-07,Nina Santos,Paralegal,2026-08-07,Prepare document index,4,125,500,
+INV-008,Smith & Gray LLP,MAT-1008,Data Privacy Review,2026-08-08,Ana Cruz,Partner,2026-08-08,Analyze privacy clause and revise risk language,1.5,450,675,
+INV-009,Bright Legal Group,MAT-1009,Board Advisory,2026-08-09,James Park,Partner,2026-08-09,Work,2,500,1000,
+INV-010,Smith & Gray LLP,MAT-1010,Contract Review,2026-08-10,Mark Lee,Associate,2026-08-10,Draft contract summary memo,6,275,1650,travel
+INV-011,Bright Legal Group,MAT-1011,Employment Matter,2026-08-11,Nina Santos,Paralegal,2026-08-11,Organize exhibits and update privilege log,2,125,250,
