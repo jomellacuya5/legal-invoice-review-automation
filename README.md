@@ -20,7 +20,7 @@ Interactive Streamlit browser playground mirroring a 5-tab **Google Sheets + Goo
 ## Project Structure
 
 ```text
-legal-invoice-review-demo/
+legal-invoice-review-automation/
 ├── data/
 │   ├── sample_invoices.csv   # Fictional sample invoice line items
 │   ├── vendor_rates.csv      # Contracted law firm timekeeper rates
