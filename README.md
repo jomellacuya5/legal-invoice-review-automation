@@ -4,6 +4,8 @@ Interactive Streamlit browser playground mirroring a 5-tab **Google Sheets + Goo
 
 > **Privacy & Architecture Note:** In production, this workflow runs natively inside Google Sheets via Google Apps Script (`runInvoiceReview`). This public repository and Streamlit app replicate the exact same rule engine using generic, fictional sample data so visitors can test validation rules safely in their browser without accessing private sheets or credentials.
 
+**Live Interactive Simulator:** [Try Legal Invoice Review Automation](https://jomella-legal-invoice-review-demo.streamlit.app/) on Streamlit Community Cloud *(runs in-browser on generic sample data — no login or private Google Sheet credentials required)*
+
 ## Configurable Validation Rules (`Billing_Rules`)
 
 | Rule ID | Rule Name | Logic | Severity |
